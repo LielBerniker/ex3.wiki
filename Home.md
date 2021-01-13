@@ -4,7 +4,7 @@ the Weighted Directed Graph include in it a couple of classes
 I will explain each class and its usability.
 
 ## NodeGraph:
-this class represent a vertex in a graph.
+this class represents a vertex in a graph.
 
 ### objects of the NodeGraph class:
 * *key* - the node contains a unique key that represents his id
@@ -50,7 +50,7 @@ the function operates at O(1) because the information about the edges in the gra
 * *all_in_edges_of_node* - this function returns the collection of edges that goes into the vertex id that the function gets.
 the function operates at O(1) because the information about the edges in the graph is kept in a dict inside of a dict.
 
-* *remove node*- this function removes a vertex from the graph if the vertex exists in the graph, the function also delete all of the edges that are going out from the vertex, and all of the edges that go into that vertex
+* *remove node*- This function removes a vertex from the graph if the vertex exists in the graph, the function also delete all of the edges that are going out from the vertex, and all of the edges that go into that vertex
 * *remove edge* - this function removes an edge between two vertices in the graph, remove the edge only if the two vertices and the edge exist in the graph.
 * *v_size* - return the number of vertices in the graph, operates at O(1) because it returns the size of the collection of the vertices.
 * *e_size*- return the number of the edges in the graph, operate at O(1) that is because the function uses the edge counter that counts the number of edges.
@@ -66,29 +66,29 @@ this class represents an algorithm that operates on a Weighted Directed Graph, t
 
 functions in the GraphAlgo class:
 * *initiate_graph* - initiate a graph, by the graph the function gets
-* *get graph* - return the current graph that the algorithms operate on 
+* *get graph* - returns the current graph that the algorithms operate on 
 
 * *shortest Path Dist* - return the shortest path from a vertex in the graph to a second vertex.
 return the distance only if there is a valid path from one vertex to the second and only if the vertex is in the graph, if not return -1. calculate the path by an inner function  short_path_by_edge
-* *shortestPath* -this function returns a tuple that containes two thingt :
-*1*) list that contains the id of the vertices in the path from one vertex to another vertex, by the two id vertices the function gets, if there is no path between the two vertices or that one of the vertices is not in the graph return null. 
-doing so by using the perent veriable in the NodeGraph with this information the function create a list ordered by the id of the vertices in the path.
-*2*) the shortest path distance .the function calculate it by summing .the weight of the edges.
+* *shortest path* -this function returns a tuple that contains a distance and a list of the nodes in the path :
+*1*) the list that contains the id of the vertices in the path from one vertex to another vertex, by the two id vertices the function gets, if there is no path between the two vertices or that one of the vertices is not in the graph return null. 
+doing so by using the parent variable in the NodeGraph with this information the function creates a list ordered by the id of the vertices in the path.
+*2*) the shortest path distance .the function calculates it by summing .the weight of the edges.
 * *save_to_json* - this function crate a string ordered in a JSON pattern that conation all of the graph information and save the JSON to a file by the name of the string the function gets
 * *load_from_jason* - load a graph and initiate the graph to the graph algorithms, loading the graph from a file named by the string the function gets.
-* *connected_component* - this function returns an id list of all the nodes that in the same conected component as the given node id.
+* *connected_component* - this function returns an id list of all the nodes in the same connected component as the given node id.
 by calling the function find_connected_component that uses the bfs algorithm
  * *connected_components*- this function returns a lists inside list 
-each list contain id of all nodes that in the same conected componennt in the graph.
- * *plot_graph*- make a visualisation of graph ,this function uses the function find_position that set the nodes in a certain position acording the number of nodes.
-if the nodes have no position we chose to order them like a recktangle to allow us to see the graph in a better way.  
+each list contains the id of all nodes in the same connected component in the graph.
+ * *plot_graph*- make a visualization of the graph, this function uses the function find_position that set the nodes in a certain position acording the number of nodes.
+if the nodes have no position we chose to order them like a rectangle to allow us to see the graph in a better way.  
 
 ## part 3
-in this part of the project we make  compereson betwee our python project and a some other solutions .
+in this part of the project, we make a comparison between our python project and some other solutions.
 ### Checking correctnes
-Checking correctness of our project using the same json files we used in a previous
+Checking correctness of our project using the same JSON files we used in a previous
 java project
-for exemple we used the plot function in order to drow the A5 jason file , represents a graph with 47 vertex that have a position.
+for example, we used the plot function in order to draw the A5 JSON file, which represents a graph with 47 vertices that have a position.
 
 ![A5](https://user-images.githubusercontent.com/73255482/104445112-67881800-55a1-11eb-96fc-5b2ce07240da.jpg)
 
@@ -96,11 +96,11 @@ and also the A4 graph
 
 ![A4](https://user-images.githubusercontent.com/73255482/104445585-ef6e2200-55a1-11eb-9f41-4bc3f9a9dd31.jpg)
 
-### run time comperson
-we preformed run time comperson between some function in this project and a previous java project.
-for this perpous we added function like conected componennt and conected componennts to the java project.
+### run time compression
+we performed run time comparison between some function in this project and a previous java project.
+for this purpose we added functions like connected component and connected components to the java project.
 
-_this function returns a hashmap contain id of all nodes that in the same conected componennt as the given id._
+_this function returns a hashmap contains the id of all nodes that in the same connected component as the given id._
 ![conected component](https://user-images.githubusercontent.com/73255482/104446200-c8fcb680-55a2-11eb-8f76-c38be66e471b.jpg)
 
 _inner function for the connected component_
@@ -109,14 +109,14 @@ _inner function for the connected component_
 _inner function for the connected component_
 ![bacwordes component](https://user-images.githubusercontent.com/73255482/104446495-36a8e280-55a3-11eb-9353-8a0a3f738ae0.jpg)
 
-_this function returns a hashmap inside a hashmap each hasmap contain id of all nodes that in the same conected componennt in the graph._
+_this function returns a hashmap inside a hashmap each hashmap contains the id of all nodes in the same connected component in the graph._
 
 ![conected components](https://user-images.githubusercontent.com/73255482/104446365-0103f980-55a3-11eb-902a-d37ceb8e5f19.jpg)
 
-and also run time comperson between our graph algorithms and networkx graph algorithms.
-to ensure that the comperason is acurate we need to operate the algorithems on the same graph for this perpous we wroght a load function to use in the networkx.
+and also run time comparison between our graph algorithms and networkx graph algorithms.
+to ensure that the comparison is accurate we need to operate the algorithms on the same graph for this purpose we wrote a load function to use in the networkx.
 
-### the run time comperson results are in this matrix:
+### the run time comparison results are in this matrix:
 
 _shortest path comperson_
 
@@ -133,10 +133,10 @@ _connected components comperson_
 
 ### adding solution graphs
 
-this is an exemples of graphs from json files that we drow using our plot_graph function-
-we drow them in random but elegant manner.
+this is an example of graphs from JSON files that we drow using our plot_graph function-
+we drow them in the shape of a square.
 
-* **json file that saves graph with no position to the nodes**
+* **JSON file that saves graph with no position to the nodes**
 
  
 G_10_80_0 - graph with 10 vertex and 80 edges
@@ -148,7 +148,7 @@ G_100_800_0 -graph with 100 vertex and 800 edges
 ![g_100_800_0](https://user-images.githubusercontent.com/73255482/104446787-9f905a80-55a3-11eb-951f-84ebdfb9adf2.jpg)
 
 
-* **json file that saves circle graph with position to the nodes **
+* **JSON file that saves circle graph with position to the nodes **
 
 
 G_10_80_1 - graph with 10 vertex and 80 edges
