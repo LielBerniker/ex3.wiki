@@ -121,6 +121,7 @@ _connected component comperson_
 
 _connected components comperson_
 
+![conected components](https://user-images.githubusercontent.com/73255482/104448734-35c58000-55a6-11eb-8300-33cf3af59fed.jpg)
 
 
 ### adding solution graphs
