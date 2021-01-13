@@ -111,6 +111,7 @@ _inner function for the connected component_
 
 _ this function returns a hashmap inside a hashmap_
 _each hasmap contain id of all nodes that in the same conected componennt in the graph._
+
 ![conected components](https://user-images.githubusercontent.com/73255482/104446365-0103f980-55a3-11eb-902a-d37ceb8e5f19.jpg)
 
 and also run time comperson between our graph algorithms and networkx graph algorithms.
