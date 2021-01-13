@@ -136,6 +136,8 @@ G_100_800_1 -graph with 100 vertex and 800 edges
 
 G_1000_8000_1 -graph with 1000 vertex and 8000 edges
 
+![g-1000_8000](https://user-images.githubusercontent.com/73255482/104447301-437a0600-55a4-11eb-8ca5-af1e6b7eda22.jpg)
+
 
 ###  Computer specifications:
 * cpu-1
