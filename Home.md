@@ -110,7 +110,13 @@ and also run time comperson between our graph algorithms and networkx graph algo
 to ensure that the comperason is acurate we need to operate the algorithems on the same graph for this perpous we wroght a load function to use in the networkx.
 
 ### the run time comperson results are in this matrix:
-&&&&& run time &&&&&
+
+_shortest path comperson_
+
+![shortest path](https://user-images.githubusercontent.com/73255482/104448113-6d7ff800-55a5-11eb-8210-2e940126d5c3.jpg)
+
+_connected component comperson_
+
 
 ### adding solution graphs
 
