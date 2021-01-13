@@ -90,8 +90,10 @@ Checking correctness of our project using the same json files we used in a previ
 java project
 for exemple we used the plot function in order to drow the A5 jason file , represents a graph with 47 vertex that have a position.
 ![A5](https://user-images.githubusercontent.com/73255482/104445112-67881800-55a1-11eb-96fc-5b2ce07240da.jpg)
+
+
 and also the A4 graph 
-&&&& a4 &&&&
+![A4](https://user-images.githubusercontent.com/73255482/104445585-ef6e2200-55a1-11eb-9f41-4bc3f9a9dd31.jpg)
 ### run time comperson
 we preformed run time comperson between some function in this project and a previous java project.
 for this perpous we added function like conected componennt and conected componennts to the java project.
