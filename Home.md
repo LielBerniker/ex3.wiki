@@ -89,11 +89,13 @@ in this part of the project we make  compereson betwee our python project and a 
 Checking correctness of our project using the same json files we used in a previous
 java project
 for exemple we used the plot function in order to drow the A5 jason file , represents a graph with 47 vertex that have a position.
+
 ![A5](https://user-images.githubusercontent.com/73255482/104445112-67881800-55a1-11eb-96fc-5b2ce07240da.jpg)
 
-
 and also the A4 graph 
+
 ![A4](https://user-images.githubusercontent.com/73255482/104445585-ef6e2200-55a1-11eb-9f41-4bc3f9a9dd31.jpg)
+
 ### run time comperson
 we preformed run time comperson between some function in this project and a previous java project.
 for this perpous we added function like conected componennt and conected componennts to the java project.
@@ -126,7 +128,7 @@ _connected components comperson_
 
 ### adding solution graphs
 
-* * json file that saves graph with no position to the nodes*
+* **json file that saves graph with no position to the nodes**
  
 G_10_80_0 - graph with 10 vertex and 80 edges
 
@@ -136,7 +138,7 @@ G_100_800_0 -graph with 100 vertex and 800 edges
 
 ![g_100_800_0](https://user-images.githubusercontent.com/73255482/104446787-9f905a80-55a3-11eb-951f-84ebdfb9adf2.jpg)
 
-* * json file that saves circle graph with position to the nodes* 
+ * **json file that saves circle graph with position to the nodes **
 
 G_10_80_1 - graph with 10 vertex and 80 edges
 
