@@ -110,6 +110,7 @@ _inner function for the connected component_
 ![bacwordes component](https://user-images.githubusercontent.com/73255482/104446495-36a8e280-55a3-11eb-9353-8a0a3f738ae0.jpg)
 
 _ this function returns a hashmap inside a hashmap_
+
 _each hasmap contain id of all nodes that in the same conected componennt in the graph._
 
 ![conected components](https://user-images.githubusercontent.com/73255482/104446365-0103f980-55a3-11eb-902a-d37ceb8e5f19.jpg)
