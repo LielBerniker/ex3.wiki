@@ -102,6 +102,7 @@ for this perpous we added function like conected componennt and conected compone
 
 ![conected component](https://user-images.githubusercontent.com/73255482/104446200-c8fcb680-55a2-11eb-8f76-c38be66e471b.jpg)
 
+![conected components](https://user-images.githubusercontent.com/73255482/104446365-0103f980-55a3-11eb-902a-d37ceb8e5f19.jpg)
 
 and also run time comperson between our graph algorithms and networkx graph algorithms.
 to ensure that the comperason is acurate we need to operate the algorithems on the same graph for this perpous we wroght a load function to use in the networkx.
