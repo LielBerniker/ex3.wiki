@@ -104,6 +104,8 @@ for this perpous we added function like conected componennt and conected compone
 
 ![conected components](https://user-images.githubusercontent.com/73255482/104446365-0103f980-55a3-11eb-902a-d37ceb8e5f19.jpg)
 
+![bacwordes component](https://user-images.githubusercontent.com/73255482/104446495-36a8e280-55a3-11eb-9353-8a0a3f738ae0.jpg)
+
 and also run time comperson between our graph algorithms and networkx graph algorithms.
 to ensure that the comperason is acurate we need to operate the algorithems on the same graph for this perpous we wroght a load function to use in the networkx.
 
