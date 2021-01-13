@@ -133,7 +133,8 @@ _connected components comperson_
 
 ### adding solution graphs
 
-this is an exemples of graphs from json files that we drow using our plot_graph function
+this is an exemples of graphs from json files that we drow using our plot_graph function-
+we drow them in random but elegant manner.
 
 * **json file that saves graph with no position to the nodes**
 
