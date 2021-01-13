@@ -132,6 +132,8 @@ G_10_80_1 - graph with 10 vertex and 80 edges
 
 G_100_800_1 -graph with 100 vertex and 800 edges
 
+![g_100_800_1](https://user-images.githubusercontent.com/73255482/104447177-1b8aa280-55a4-11eb-9b69-776801f5e1f6.jpg)
+
 G_1000_8000_1 -graph with 1000 vertex and 8000 edges
 
 
