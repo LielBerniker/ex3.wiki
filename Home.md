@@ -100,14 +100,18 @@ and also the A4 graph
 we preformed run time comperson between some function in this project and a previous java project.
 for this perpous we added function like conected componennt and conected componennts to the java project.
 
-
+_this function returns a hashmap contain id of all nodes that in the same conected componennt as the given id._
 ![conected component](https://user-images.githubusercontent.com/73255482/104446200-c8fcb680-55a2-11eb-8f76-c38be66e471b.jpg)
 
+_inner function for the connected component_
 ![conected component](https://user-images.githubusercontent.com/73255482/104445821-483dba80-55a2-11eb-859f-b9c8e9ee8be2.jpg)
 
-![conected components](https://user-images.githubusercontent.com/73255482/104446365-0103f980-55a3-11eb-902a-d37ceb8e5f19.jpg)
-
+_inner function for the connected component_
 ![bacwordes component](https://user-images.githubusercontent.com/73255482/104446495-36a8e280-55a3-11eb-9353-8a0a3f738ae0.jpg)
+
+_ this function returns a hashmap inside a hashmap_
+_each hasmap contain id of all nodes that in the same conected componennt in the graph._
+![conected components](https://user-images.githubusercontent.com/73255482/104446365-0103f980-55a3-11eb-902a-d37ceb8e5f19.jpg)
 
 and also run time comperson between our graph algorithms and networkx graph algorithms.
 to ensure that the comperason is acurate we need to operate the algorithems on the same graph for this perpous we wroght a load function to use in the networkx.
