@@ -100,9 +100,10 @@ and also the A4 graph
 we preformed run time comperson between some function in this project and a previous java project.
 for this perpous we added function like conected componennt and conected componennts to the java project.
 
-![conected component](https://user-images.githubusercontent.com/73255482/104445821-483dba80-55a2-11eb-859f-b9c8e9ee8be2.jpg)
 
 ![conected component](https://user-images.githubusercontent.com/73255482/104446200-c8fcb680-55a2-11eb-8f76-c38be66e471b.jpg)
+
+![conected component](https://user-images.githubusercontent.com/73255482/104445821-483dba80-55a2-11eb-859f-b9c8e9ee8be2.jpg)
 
 ![conected components](https://user-images.githubusercontent.com/73255482/104446365-0103f980-55a3-11eb-902a-d37ceb8e5f19.jpg)
 
@@ -128,7 +129,9 @@ _connected components comperson_
 
 ### adding solution graphs
 
+
 * **json file that saves graph with no position to the nodes**
+
  
 G_10_80_0 - graph with 10 vertex and 80 edges
 
@@ -138,7 +141,8 @@ G_100_800_0 -graph with 100 vertex and 800 edges
 
 ![g_100_800_0](https://user-images.githubusercontent.com/73255482/104446787-9f905a80-55a3-11eb-951f-84ebdfb9adf2.jpg)
 
- * **json file that saves circle graph with position to the nodes **
+* **json file that saves circle graph with position to the nodes **
+
 
 G_10_80_1 - graph with 10 vertex and 80 edges
 
