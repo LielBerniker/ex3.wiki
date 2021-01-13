@@ -118,6 +118,8 @@ to ensure that the comperason is acurate we need to operate the algorithems on t
  
 G_10_80_0 - graph with 10 vertex and 80 edges
 
+![g_10_80_0](https://user-images.githubusercontent.com/73255482/104446614-648e2700-55a3-11eb-8360-fba21b3c3e9d.jpg)
+
 G_100_800_0 -graph with 100 vertex and 800 edges
 
 
