@@ -136,7 +136,7 @@ _connected components comperson_
 this is an example of graphs from JSON files that we drow using our plot_graph function-
 we drow them in the shape of a square.
 
-* **JSON file that saves graph with no position to the nodes**
+**JSON file that saves graph with no position to the nodes**
 
  
 G_10_80_0 - graph with 10 vertex and 80 edges
